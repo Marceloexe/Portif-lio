@@ -1,0 +1,11 @@
+# Pasta de sistema e IDEs
+.vscode/
+.idea/
+.DS_Store
+thumbs.db
+
+# Temporários do Gemini
+.gemini/
+
+# Logs
+*.log
